@@ -1,7 +1,7 @@
 import pandas as pd
 import os
 
-DATA_PATH = os.path.join(os.path.dirname(__file__), "data", "recipes.csv")
+DATA_PATH = os.path.join(os.path.dirname(__file__), "recipes.csv")
 
 
 def load_data() -> pd.DataFrame:
