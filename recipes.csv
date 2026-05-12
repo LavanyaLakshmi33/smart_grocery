@@ -1,0 +1,33 @@
+Recipe,Ingredients,Calories,Diet,Cuisine,PrepTime,Protein,Fiber,Tags
+Veg Salad,"lettuce,tomato,cucumber,olive oil",150,veg,Mediterranean,10,5,4,light;quick;raw
+Paneer Stir Fry,"paneer,onion,capsicum,garlic,oil",320,veg,Indian,20,18,3,high-protein;spicy
+Chicken Curry,"chicken,onion,tomato,ginger,garlic,oil",420,non-veg,Indian,35,32,3,spicy;comfort
+Oats Bowl,"oats,milk,banana,honey",210,veg,Continental,10,8,5,breakfast;filling
+Egg Omelette,"egg,onion,pepper,butter",260,non-veg,Continental,10,14,1,breakfast;quick
+Fruit Smoothie,"banana,milk,honey,strawberry",190,veg,Continental,5,4,3,breakfast;quick;sweet
+Grilled Chicken,"chicken,pepper,garlic,lemon,oil",360,non-veg,Continental,25,35,1,high-protein;lean
+Veg Sandwich,"bread,tomato,cucumber,butter,lettuce",230,veg,Continental,10,6,4,lunch;quick
+Dal Tadka,"lentils,onion,tomato,garlic,cumin,oil",280,veg,Indian,30,14,9,comfort;high-fiber
+Rajma Chawal,"kidney beans,rice,onion,tomato,spices",420,veg,Indian,40,16,12,comfort;filling
+Palak Paneer,"spinach,paneer,onion,garlic,cream",350,veg,Indian,25,20,5,rich;comfort
+Masala Dosa,"rice batter,potato,onion,mustard seeds",310,veg,South Indian,30,7,3,breakfast;crispy
+Idli Sambar,"rice batter,lentils,vegetables,spices",200,veg,South Indian,20,8,6,breakfast;light
+Upma,"semolina,onion,carrot,peas,oil",240,veg,South Indian,15,6,4,breakfast;quick
+Poha,"flattened rice,onion,potato,peanuts,turmeric",220,veg,Indian,15,5,3,breakfast;light
+Aloo Paratha,"wheat flour,potato,butter,spices",380,veg,Punjabi,25,8,5,breakfast;filling
+Chole Bhature,"chickpeas,flour,onion,tomato,spices",490,veg,Punjabi,45,18,10,indulgent;comfort
+Matar Paneer,"paneer,peas,tomato,onion,cream,spices",370,veg,Indian,30,19,6,comfort;rich
+Egg Fried Rice,"rice,egg,carrot,peas,soy sauce,garlic",340,non-veg,Chinese,20,14,3,lunch;quick
+Chicken Biryani,"rice,chicken,onion,yogurt,spices,saffron",490,non-veg,Mughlai,60,30,2,indulgent;special
+Mutton Rogan Josh,"mutton,onion,yogurt,spices,oil",460,non-veg,Kashmiri,60,35,2,spicy;rich
+Fish Curry,"fish,coconut milk,tomato,onion,spices",380,non-veg,Coastal,25,28,2,coastal;spicy
+Prawn Masala,"prawns,onion,tomato,garlic,spices",320,non-veg,Coastal,20,26,2,coastal;quick
+Tandoori Chicken,"chicken,yogurt,lemon,spices",310,non-veg,Indian,40,38,1,high-protein;lean
+Sprouts Salad,"moong sprouts,tomato,onion,lemon,coriander",160,veg,Indian,10,12,7,light;high-protein;raw
+Quinoa Bowl,"quinoa,cucumber,tomato,olive oil,lemon",290,veg,Continental,20,10,5,healthy;light
+Greek Yogurt Bowl,"yogurt,granola,honey,blueberry,strawberry",270,veg,Continental,5,10,3,breakfast;sweet
+Avocado Toast,"bread,avocado,lemon,salt,pepper",280,veg,Continental,10,5,7,breakfast;trendy
+Tofu Stir Fry,"tofu,broccoli,carrot,soy sauce,garlic,oil",270,veg,Asian,20,16,5,healthy;high-protein
+Pasta Primavera,"pasta,zucchini,cherry tomato,garlic,olive oil,basil",390,veg,Italian,25,12,4,comfort;dinner
+Egg Bhurji,"egg,onion,tomato,pepper,butter,coriander",280,non-veg,Indian,15,16,2,breakfast;quick;spicy
+Keema Paratha,"wheat flour,mutton mince,onion,spices,butter",440,non-veg,Punjabi,35,22,4,filling;breakfast
